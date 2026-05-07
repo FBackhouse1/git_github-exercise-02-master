@@ -1,0 +1,23 @@
+[33mcommit debc75d61181de83020a62512e37cb2fc50b2128[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Fenner Backhouse <fennerbackhouse@gmail.com>
+Date:   Thu May 7 15:11:03 2026 +0100
+
+    Added first name
+
+[33mcommit 6a276d97515e869998577798d41c1365df93760f[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Miguel Sanchez <miguel.sanchezr@outlook.com>
+Date:   Mon Oct 27 11:55:25 2025 +0000
+
+    Update some fields.
+
+[33mcommit 76beeed5e780c7451910326f465a46c46d96750b[m
+Author: Miguel Sanchez <miguel.sanchezr@outlook.com>
+Date:   Mon Oct 27 11:53:28 2025 +0000
+
+    Updated some fields.
+
+[33mcommit 1f5838b20299957002e13ec391b3071fefc64a8e[m
+Author: Miguel Sanchez <miguel.sanchezr@outlook.com>
+Date:   Mon Oct 27 11:51:41 2025 +0000
+
+    First commit.
